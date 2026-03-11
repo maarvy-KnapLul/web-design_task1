@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI/UX Дизайнер · Портфолио</title>
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА / НАВИГАЦИЯ -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">Арина Матвеева</div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-toggle__icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ГЛАВНАЯ / О СЕБЕ (с фотографией) -->
+<section class="section hero">
+    <div class="container">
+        <div class="hero__grid">
+            <!-- Колонка с текстом -->
+            <div class="hero__content">
+                <h1 class="hero__title">UI/UX Designer</h1>
+                <!-- INFO: Заменить рыбу на свое описание -->
+                <p class="hero__desc">
+                    Привет! Меня зовут Матвеева Арина. Я многопрофильный специалист в сфере UX/UI дизайна.
+                </p>
+                <p class="hero__location">📍 Санкт-Петербург, Росиия</p>
+                <a href="#contacts" class="button button--primary">Связаться</a>
+            </div>
+            <!-- Колонка с фотографией -->
+            <div class="hero__image">
+                <img src="img.png" alt="Фото [Имя Фамилия]" class="hero__photo">
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- ОБРАЗОВАНИЕ -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Образование</h2>
+                <div class="card-list">
+                    <!-- ITEM 1: Заменить данные -->
+                    <div class="card">
+                        <h3 class="card__title">Бакалавриат · Прикладная информатика в дизайне</h3>
+                        <p class="card__subtitle">СПБГУПТД · 2021 — 2026</p>
+                    </div>                    
+                </div>
+            </div>
+        </section>
+
+        <!-- НАВЫКИ -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Навыки</h2>
+                <div class="skills-grid">
+                    <!-- Заменить список навыков -->
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Adobe Photoshop</span>
+                    <span class="skill-tag">Adobe Illustrator</span>
+                    <span class="skill-tag">Adobe AffterEffekts</span>
+                    <span class="skill-tag">User Flow</span>
+                    <span class="skill-tag">Wireframing</span>
+                    <span class="skill-tag">Prototyping</span>
+                    <span class="skill-tag">UI-киты</span>
+                    <span class="skill-tag">Дизайн-системы</span>                    
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРОЕКТЫ -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section__title">Проекты</h2>
+                <div class="card-list">
+                    <!-- ITEM 1: Заменить данные -->
+                    <div class="card card--project">
+                        <h3 class="card__title">Сайт для книжного магазина "ForestBook"</h3>
+                        <p class="card__desc">Простой сайт для интернет магазина с книгами. С интересным и уютным дизайном в котором переплелись природные мотивы</p>
+                        <!-- INFO: Ссылки заменить -->
+                        <a href="https://www.figma.com/design/C8OHHz1r8Z8yrey1gExmzG/web-design--Copy-?node-id=30-32&t=vSemWrd5WfbZ5DVA-1" class="card__link" target="_blank">Смотреть кейс →</a>
+                    </div>
+                    <!-- ITEM 2: Заменить данные -->
+                    <div class="card card--project">
+                        <h3 class="card__title">Мобильное приложение для аудиогида по Владивостоку</h3>
+                        <p class="card__desc">Приложение созданное для города Владивостока, чтобы помогать туристам и жителям города исследовать город в новом ключе и с удобством</p>
+                        <a href="https://www.figma.com/design/fheC9RemSY1kpI08heSG6X/%D0%A0%D0%98%D0%A2%D0%9F-%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA?node-id=0-1&t=ByCwSIhYtqJiP6Dy-1" class="card__link" target="_blank">Смотреть кейс →</a>
+                    </div>
+                    <!-- ITEM 3: Заменить данные -->
+                    <div class="card card--project">
+                        <h3 class="card__title">Веб-приложение для обмена книгами "BookSwap"</h3>
+                        <p class="card__desc">Уютное приложение с ярким и минималистичным дизайном где пользователи могут обмениваться своими книгами</p>
+                        <a href="https://www.figma.com/design/wFiponn0jji8RqU1ihrfCe/%D0%B2%D0%B5%D0%B1?node-id=0-1&t=gEYpw57FLOBpE6mP-1" class="card__link" target="_blank">Смотреть кейс →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ -->
+        <section class="section" id="contacts">
+            <div class="container">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contacts">
+                    <!-- INFO: Заменить ссылки -->
+                    <p class="contacts__item">✉️ <a href="maarvy@yandex.ru">maarvy@yandex.ru</a></p>
+                    <p class="contacts__item">📱 <a href="tel:+79500379545">+79500379545</a></p>
+                    <p class="contacts__item">💼 <a href="#" target="_blank">GitHub</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ (FOOTER) -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <p>© <span id="currentYear"></span> Матвеева Арина. Все права защищены.</p>
+            <!-- INFO: Обязательно указать нейросеть и время -->
+            <p class="footer__info">
+                <span class="footer__meta">Нейросеть: Claude 3.5 Sonnet</span>
+                <span class="footer__meta">Время выполнения: 40 минут</span>
+            </p>
+            <p class="footer__js-info">
+                <span class="footer__meta">⚡ JS: переключение темы (светлая/темная)</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Подключение JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
